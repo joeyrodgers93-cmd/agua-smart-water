@@ -1,2 +1,3 @@
 # agua-smart-water
 test
+Fix: German locale date format broke PDF export (AGUA-41)
